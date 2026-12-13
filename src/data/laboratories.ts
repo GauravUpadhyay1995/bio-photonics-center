@@ -85,4 +85,46 @@ export const LABORATORIES: Laboratory[] = [
     image: "/images/science/laser-interferometer.svg",
     imageAlt: "Illustrative Ultrafast Laser Diagnostics Lab",
   },
+  {
+    id: "lab-quantum-entangled-optics",
+    name: "Quantum Biophotonics & Entangled Photon Suite",
+    shortName: "Quantum Optics Suite",
+    description:
+      "Cryogenic superconducting nanowire detection and SPDC entangled-photon interferometry laboratory for ultra-low-dose biological imaging.",
+    capabilities: [
+      "810 nm Type-II SPDC Entangled Photon Generation",
+      "Dispersion-Cancelled Quantum OCT",
+      "Sub-Picowatt Retinal & Embryonic Photobiology",
+    ],
+    equipmentHighlights: [
+      "Cryogenic 8-Channel SNSPD Array (96% QE)",
+      "405 nm Narrow-Linewidth Pump Laser",
+      "Picosecond Time-Correlated Single-Photon Counter",
+    ],
+    inCharge: "Prof. (Dr.) Aarav Deshmukh",
+    bookingStatus: "By Prior Appointment",
+    image: "/images/science/oct-imaging.svg",
+    imageAlt: "Illustrative Quantum Biophotonics Suite",
+  },
+  {
+    id: "lab-holographic-optogenetics",
+    name: "Holographic Optogenetics & Brillouin Biomechanics Lab",
+    shortName: "Optogenetics & Biomechanics Lab",
+    description:
+      "Dedicated to 3D holographic two-photon neural stimulation, dual-beam optical tweezers, and non-contact Brillouin elastography.",
+    capabilities: [
+      "3D Spatial Light Modulator (SLM) Photostimulation",
+      "Dual-Trap Optical Force Spectroscopy (0.2 pN)",
+      "High-Contrast VIPA Brillouin Viscoelastic Mapping",
+    ],
+    equipmentHighlights: [
+      "1035 nm Yb-Fiber Amplified Femtosecond Laser",
+      "1920x1152 Liquid-Crystal Spatial Light Modulator",
+      "Quad-Photodiode Position Sensitive Detector",
+    ],
+    inCharge: "Dr. Ananya Sen",
+    bookingStatus: "Available for Academic & Industry Access",
+    image: "/images/science/fluorescence-microscopy.svg",
+    imageAlt: "Illustrative Holographic Optogenetics & Biomechanics Lab",
+  },
 ];

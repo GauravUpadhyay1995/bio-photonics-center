@@ -79,4 +79,30 @@ export const TECHNOLOGIES: Technology[] = [
     image: "/images/science/ai-imaging.svg",
     imageAlt: "Illustrative AI optical image reconstruction pipeline",
   },
+  {
+    slug: "q-oct-lowdose",
+    title: "QuantEye 810 — Sub-Picowatt Quantum Entangled OCT",
+    trl: 4,
+    commercializationStatus: "Prototype Validation",
+    problemStatement:
+      "High-intensity NIR probing in conventional OCT can induce photothermal stress during prolonged embryonic or photosensitive retinal imaging.",
+    proposedSolution:
+      "Entangled SPDC photon-pair interferometer with cryogenic SNSPD detection achieving 0.8 µm axial resolution at 0.4 pW illumination.",
+    applications: ["Photoreceptor Diagnostics", "Developmental Biology", "Corneal Cross-Linking"],
+    image: "/images/science/oct-imaging.svg",
+    imageAlt: "Illustrative quantum entangled OCT system",
+  },
+  {
+    slug: "angiopat-nir2",
+    title: "AngioPAT 1064 — Handheld NIR-II Photoacoustic Vascular Imager",
+    trl: 5,
+    commercializationStatus: "Industry Co-Development",
+    problemStatement:
+      "Superficial optical imaging cannot resolve deep microvascular oxygenation beyond 1 mm without invasive contrast agents.",
+    proposedSolution:
+      "1064 nm pulsed laser delivery paired with a curved 256-element ultrasonic array for label-free 4 mm deep oximetry.",
+    applications: ["Peripheral Artery Disease", "Flap Perfusion Monitoring", "Oncology Angiogenesis"],
+    image: "/images/science/laser-interferometer.svg",
+    imageAlt: "Illustrative NIR-II photoacoustic vascular imager",
+  },
 ];

@@ -113,4 +113,46 @@ export const RESEARCH_AREAS: ResearchArea[] = [
     relatedProjectSlugs: ["ss-oct-retinal-screening", "sers-oral-oncology"],
     metricsLabel: "Real-Time Inference",
   },
+  {
+    slug: "quantum-biophotonics",
+    title: "Quantum Biophotonics & Entangled OCT",
+    shortDescription:
+      "Spontaneous parametric down-conversion (SPDC) photon-pair interferometry for sub-picowatt imaging of photosensitive retinal tissue.",
+    fullDescription:
+      "Our quantum optics division harnesses non-classical entangled photon pairs at 810 nm paired with superconducting nanowire single-photon detectors (SNSPDs) to achieve dispersion-cancelled optical coherence tomography at four orders of magnitude lower illumination.",
+    image: "/images/science/oct-imaging.svg",
+    imageAlt: "Illustrative quantum entangled photon interferometry diagram",
+    leadResearcherSlug: "aarav-deshmukh",
+    keyFocus: ["Entangled Photon OCT", "SNSPD Detection", "Sub-Picowatt Dosimetry"],
+    relatedProjectSlugs: ["ss-oct-retinal-screening"],
+    metricsLabel: "0.8 µm Quantum Axial",
+  },
+  {
+    slug: "holographic-optogenetics",
+    title: "Holographic Optogenetics & Neural Optics",
+    shortDescription:
+      "Two-photon spatial light modulation (SLM) for millisecond-precision stimulation and optical recording of neural microcircuits.",
+    fullDescription:
+      "By combining computer-generated holography at 920 nm with genetically encoded calcium and voltage indicators, we enable simultaneous three-dimensional photostimulation and volumetric functional imaging in living neural tissue.",
+    image: "/images/science/fluorescence-microscopy.svg",
+    imageAlt: "Illustrative holographic two-photon optogenetics optical train",
+    leadResearcherSlug: "ananya-sen",
+    keyFocus: ["3D Holographic SLM", "Two-Photon Stimulation", "All-Optical Electrophysiology"],
+    relatedProjectSlugs: ["adaptive-flim-neuro"],
+    metricsLabel: "1.2 ms Temporal Precision",
+  },
+  {
+    slug: "optical-tweezers-biomechanics",
+    title: "Optical Tweezers & Brillouin Biomechanics",
+    shortDescription:
+      "Dual-beam optical trapping and non-contact Brillouin scattering spectroscopy for single-cell mechanobiology.",
+    fullDescription:
+      "Using tightly focused 1064 nm continuous-wave optical traps and high-contrast VIPA spectrometers, we measure piconewton membrane tension and intracellular viscoelasticity in red blood cells, organoids, and circulating tumor cells.",
+    image: "/images/science/laser-interferometer.svg",
+    imageAlt: "Illustrative dual-beam optical trapping and Brillouin scattering setup",
+    leadResearcherSlug: "kabir-malhotra",
+    keyFocus: ["Optical Trapping", "Brillouin Microscopy", "Cellular Mechanobiology"],
+    relatedProjectSlugs: ["adaptive-flim-neuro"],
+    metricsLabel: "0.2 pN Force Precision",
+  },
 ];
