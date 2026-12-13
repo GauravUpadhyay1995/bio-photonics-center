@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#1E1B4B"/>
+  <!-- Excitation Cone -->
+  <polygon points="400,60 280,310 520,310" fill="#A78BFA" fill-opacity="0.18" stroke="#C4B5FD" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <rect x="360" y="36" width="80" height="28" rx="4" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="400" y="54" fill="#EDE9FE" font-family="monospace" font-size="11" text-anchor="middle">808 nm</text>
+  <!-- Tissue Target -->
+  <ellipse cx="400" cy="330" rx="180" ry="65" fill="#312E81" stroke="#818CF8" stroke-width="2"/>
+  <circle cx="400" cy="325" r="38" fill="#F43F5E" fill-opacity="0.35" stroke="#FB7185" stroke-width="2"/>
+  <text x="400" y="330" fill="#FFE4E6" font-family="monospace" font-size="12" text-anchor="middle">¹O₂ ZONE</text>
+  <!-- 1270 nm Feedback -->
+  <path d="M 435 305 Q 560 220 620 140" stroke="#22D3EE" stroke-width="2.5" fill="none"/>
+  <rect x="570" y="105" width="140" height="34" rx="4" fill="#0F172A" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="640" y="126" fill="#22D3EE" font-family="monospace" font-size="11" text-anchor="middle">1270 nm DOSIMETRY</text>
+  <text x="400" y="450" fill="#C4B5FD" font-family="monospace" font-size="12" text-anchor="middle">CLOSED-LOOP PHOTODYNAMIC THERAPY &amp; SINGLET-OXYGEN CONTROL</text>
+</svg>

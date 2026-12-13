@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#062825"/>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#0F766E" fill-opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <!-- Substrate Chip -->
+  <rect x="160" y="130" width="480" height="240" rx="10" fill="#0A3A36" stroke="#14B8A6" stroke-width="2"/>
+  <!-- Microfluidic Channel -->
+  <path d="M 190 250 H 270 C 295 250 295 200 325 200 H 475 C 505 200 505 250 530 250 H 610" stroke="#5EEAD4" stroke-width="14" stroke-linecap="round" fill="none" stroke-opacity="0.25"/>
+  <path d="M 190 250 H 270 C 295 250 295 300 325 300 H 475 C 505 300 505 250 530 250 H 610" stroke="#2DD4BF" stroke-width="14" stroke-linecap="round" fill="none" stroke-opacity="0.25"/>
+  <!-- Gold Nanodisk Array -->
+  <g fill="#FBBF24">
+    <circle cx="360" cy="200" r="8"/><circle cx="385" cy="200" r="8"/><circle cx="410" cy="200" r="8"/><circle cx="435" cy="200" r="8"/>
+    <circle cx="360" cy="300" r="8"/><circle cx="385" cy="300" r="8"/><circle cx="410" cy="300" r="8"/><circle cx="435" cy="300" r="8"/>
+  </g>
+  <!-- Plasmonic Resonance Halo -->
+  <circle cx="397" cy="200" r="52" stroke="#FDE68A" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="397" cy="300" r="52" stroke="#FDE68A" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Ports -->
+  <circle cx="190" cy="250" r="14" fill="#134E4A" stroke="#5EEAD4" stroke-width="2"/>
+  <circle cx="610" cy="250" r="14" fill="#134E4A" stroke="#5EEAD4" stroke-width="2"/>
+  <text x="190" y="290" fill="#99F6E4" font-family="monospace" font-size="11" text-anchor="middle">SAMPLE INLET</text>
+  <text x="610" y="290" fill="#99F6E4" font-family="monospace" font-size="11" text-anchor="middle">CAPILLARY OUT</text>
+  <text x="400" y="100" fill="#CCFBF1" font-family="monospace" font-size="14" text-anchor="middle">LSPR GOLD-NANODISK BIOSENSOR ARRAY</text>
+  <text x="400" y="405" fill="#5EEAD4" font-family="monospace" font-size="12" text-anchor="middle">FEMTOMOLAR LABEL-FREE BIOMARKER DETECTION</text>
+</svg>

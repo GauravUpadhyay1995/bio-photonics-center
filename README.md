@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Biophotonics Centre — Seven Website Theme Demonstrations
 
-## Getting Started
+A frontend-only Next.js 16+ (App Router, TypeScript strict mode, Tailwind CSS v4, Framer Motion, Lucide React) demonstration showcasing **seven distinct institutional website themes** for the **Centre for Biophotonics & Optical Sciences**.
 
-First, run the development server:
+> **Note:** All statistics, researchers, publications, patents, projects, and announcements are **illustrative demonstration content** only. Contact forms perform client-side validation only and do not submit data to any backend server.
+
+## Routes & Themes
+
+- `/` — **Theme Selection Portal** (Client-side favorites in `localStorage`, desktop/mobile preview toggle, side-by-side comparison view)
+- `/theme-1` — **Academic Excellence** (`#0B1F3A`, `#B99A54`, Playfair Display + Inter)
+- `/theme-2` — **Future of Photonics** (`#020617`, `#22D3EE`, `#818CF8`, Space Grotesk + Inter)
+- `/theme-3` — **Biomedical Innovation** (`#064E3B`, `#0D9488`, `#CCFBF1`, Manrope + DM Sans)
+- `/theme-4` — **Minimal Research** (`#171717`, `#FFFFFF`, `#2563EB`, Inter)
+- `/theme-5` — **Optical Innovation** (`#312E81`, `#7C3AED`, `#A78BFA`, Plus Jakarta Sans)
+- `/theme-6` — **Institutional Heritage** (`#7F1D1D`, `#B45309`, `#FFFBEB`, Merriweather + Inter)
+- `/theme-7` — **Immersive Science** (`#111827`, `#0369A1`, `#38BDF8`, Manrope)
+
+Each theme includes 21 complete routes (`/about`, `/research`, `/research/[slug]`, `/projects`, `/projects/[slug]`, `/publications`, `/patents`, `/technologies`, `/laboratories`, `/team`, `/team/[slug]`, `/collaborations`, `/events`, `/events/[slug]`, `/news`, `/news/[slug]`, `/gallery`, `/careers`, `/documents`, `/contact`).
+
+## Local Development & Static Export
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # Start local dev server at http://localhost:3000
+npm run lint     # Run ESLint
+npx tsc --noEmit # Run strict TypeScript check
+npm run build    # Generates static export in ./out
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploying to Vercel
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Push this repository to GitHub/GitLab/Bitbucket.
+2. Import the project in Vercel.
+3. Keep default Next.js build settings (`npm run build`); `next.config.ts` is configured with `output: "export"` and `images: { unoptimized: true }`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Extracting the Finalized Theme for Production (MongoDB + CMS)
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Once the client selects a theme (e.g., `theme-1`):
+1. Copy `src/components/theme-X/ThemeXShell.tsx`, `src/components/theme-X/ThemeXHome.tsx`, and `THEME_TOKENS["theme-X"]` from `src/config/theme-styles.ts` into your production Next.js repository.
+2. Replace imports from `@/data/*` with server-side service/repository calls backed by MongoDB/Mongoose collections (`research_areas`, `research_projects`, `publications`, `patents`, `technologies`, `team_members`, `laboratories`, `events`, `news`, `collaborators`, `documents`, `gallery_items`).
+3. Remove `PreviewToolbar` and `ThemeShellFrame` viewport wrapper in production.

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0F172A"/>
+  <!-- Silicon Nitride Waveguide Bus -->
+  <rect x="80" y="238" width="640" height="16" rx="4" fill="#38BDF8"/>
+  <!-- Microring Resonators -->
+  <circle cx="280" cy="175" r="50" stroke="#22D3EE" stroke-width="12" fill="none"/>
+  <circle cx="440" cy="175" r="50" stroke="#818CF8" stroke-width="12" fill="none"/>
+  <circle cx="590" cy="175" r="50" stroke="#A78BFA" stroke-width="12" fill="none"/>
+  <!-- Labels -->
+  <text x="280" y="180" fill="#E0F2FE" font-family="monospace" font-size="11" text-anchor="middle">λ₁</text>
+  <text x="440" y="180" fill="#E0E7FF" font-family="monospace" font-size="11" text-anchor="middle">λ₂</text>
+  <text x="590" y="180" fill="#EDE9FE" font-family="monospace" font-size="11" text-anchor="middle">λ₃</text>
+  <text x="140" y="285" fill="#94A3B8" font-family="monospace" font-size="11">1550 nm BUS WAVEGUIDE</text>
+  <text x="400" y="420" fill="#CBD5E1" font-family="monospace" font-size="13" text-anchor="middle">SILICON NITRIDE MICRORING RESONATOR ARRAY</text>
+</svg>

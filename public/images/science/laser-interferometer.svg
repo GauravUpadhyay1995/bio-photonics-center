@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#020617"/>
+  <!-- Optical Table Breadboard -->
+  <rect x="60" y="340" width="680" height="40" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  <!-- Laser Cavity -->
+  <rect x="90" y="210" width="160" height="60" rx="4" fill="#0F172A" stroke="#22D3EE" stroke-width="2"/>
+  <text x="170" y="245" fill="#22D3EE" font-family="monospace" font-size="12" text-anchor="middle">120 fs Ti:Saph</text>
+  <!-- Beam Path -->
+  <line x1="250" y1="240" x2="410" y2="240" stroke="#22D3EE" stroke-width="3"/>
+  <line x1="410" y1="240" x2="540" y2="120" stroke="#22D3EE" stroke-width="3"/>
+  <line x1="540" y1="120" x2="660" y2="240" stroke="#38BDF8" stroke-width="3"/>
+  <!-- Mirrors -->
+  <line x1="395" y1="255" x2="425" y2="225" stroke="#94A3B8" stroke-width="4"/>
+  <line x1="525" y1="105" x2="555" y2="135" stroke="#94A3B8" stroke-width="4"/>
+  <!-- Photoacoustic Ring -->
+  <circle cx="660" cy="240" r="46" stroke="#818CF8" stroke-width="4" stroke-dasharray="10 6" fill="none"/>
+  <circle cx="660" cy="240" r="14" fill="#22D3EE" fill-opacity="0.4"/>
+  <text x="400" y="435" fill="#94A3B8" font-family="monospace" font-size="12" text-anchor="middle">ULTRAFAST OPTICAL BENCH &amp; PHOTOACOUSTIC RING ARRAY</text>
+</svg>

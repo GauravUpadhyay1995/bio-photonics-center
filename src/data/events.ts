@@ -1,0 +1,110 @@
+import type { EventItem } from "@/types";
+
+export const EVENTS: EventItem[] = [
+  {
+    slug: "international-symposium-biophotonics-2026",
+    title: "Annual Symposium on Translational Biophotonics 2026",
+    type: "Symposium",
+    date: "14–16 October 2026",
+    time: "09:30 – 17:30 IST",
+    venue: "Main Auditorium, Photonic Sciences Block",
+    registrationStatus: "Open",
+    summary:
+      "Three-day flagship symposium bringing together optical physicists, clinicians, and med-tech innovators around non-invasive diagnostics.",
+    agenda: [
+      "Day 1: Keynote Lectures on Swept-Source OCT & Photoacoustics",
+      "Day 2: Clinical Translation Roundtable & Live Lab Demonstrations",
+      "Day 3: Young Investigators Poster Session & Industry Pitch",
+    ],
+    speakers: ["Prof. Aarav Deshmukh", "Prof. Helena Lindqvist", "Dr. Priya Nair"],
+    image: "/images/science/oct-imaging.svg",
+    imageAlt: "Illustrative symposium banner for Translational Biophotonics 2026",
+  },
+  {
+    slug: "hands-on-flim-workshop",
+    title: "Hands-On Workshop: Two-Photon & FLIM Microscopy",
+    type: "Workshop",
+    date: "22–24 November 2026",
+    time: "10:00 – 16:30 IST",
+    venue: "Super-Resolution Microscopy Core (Lab 3)",
+    registrationStatus: "Open",
+    summary:
+      "Intensive benchtop training on multiphoton alignment, TCSPC lifetime fitting, and adaptive optics aberration correction.",
+    agenda: [
+      "Optical Alignment & Femtosecond Dispersion Compensation",
+      "Phasor Plot Analysis for NADH/FAD Metabolic Imaging",
+    ],
+    speakers: ["Dr. Ananya Sen", "Dr. Kabir Malhotra"],
+    image: "/images/science/fluorescence-microscopy.svg",
+    imageAlt: "Illustrative microscopy workshop visual",
+  },
+  {
+    slug: "plasmonic-biosensors-colloquium",
+    title: "Colloquium: Point-of-Care Plasmonic & Silicon Nitride Biosensors",
+    type: "Seminar",
+    date: "04 September 2026",
+    time: "15:00 – 16:30 IST",
+    venue: "Seminar Hall B & Hybrid Stream",
+    registrationStatus: "Closing Soon",
+    summary:
+      "Technical seminar examining microfluidic integration challenges and surface functionalization for clinical-grade optical biosensors.",
+    agenda: [
+      "Nanodisk Array Fabrication at Wafer Scale",
+      "Clinical Matrix Interference & Reference Channel Design",
+    ],
+    speakers: ["Dr. Rohan Kulkarni", "Dr. Neha Verma"],
+    image: "/images/science/biosensor-chip.svg",
+    imageAlt: "Illustrative plasmonic biosensor colloquium visual",
+  },
+  {
+    slug: "ai-optical-reconstruction-webinar",
+    title: "Webinar: Physics-Informed Deep Learning for Optical Tomography",
+    type: "Webinar",
+    date: "19 August 2026",
+    time: "16:00 – 17:15 IST",
+    venue: "Online Broadcast",
+    registrationStatus: "Open",
+    summary:
+      "Exploring self-supervised speckle denoising and real-time retinal layer segmentation without compromising diagnostic fidelity.",
+    agenda: [
+      "Complex-Domain OCT Noise Modeling",
+      "Live Inference Benchmark on Portable Hardware",
+    ],
+    speakers: ["Dr. Priya Nair", "Kavya Iyer"],
+    image: "/images/science/ai-imaging.svg",
+    imageAlt: "Illustrative AI optical reconstruction webinar visual",
+  },
+  {
+    slug: "laser-safety-dosimetry-bootcamp",
+    title: "Clinical Laser Safety & Photodynamic Dosimetry Bootcamp",
+    type: "Conference",
+    date: "08–09 December 2026",
+    time: "09:30 – 17:00 IST",
+    venue: "Photonic Sciences Block",
+    registrationStatus: "Open",
+    summary:
+      "Certification-oriented program covering ANSI/IEC laser safety standards and optical fluence calibration for therapeutic lasers.",
+    agenda: [
+      "Class 3B/4 Laser Hazard Assessment",
+      "1270 nm Singlet-Oxygen Dosimetry Lab",
+    ],
+    speakers: ["Dr. Vikram Chatterjee", "Dr. Kenji Takahashi"],
+    image: "/images/science/pdt-therapy.svg",
+    imageAlt: "Illustrative laser safety and PDT dosimetry visual",
+  },
+  {
+    slug: "winter-school-biophotonics-2025",
+    title: "Winter School on Nanophotonics & Biomedical Spectroscopy (Archive)",
+    type: "Workshop",
+    date: "12–15 December 2025",
+    time: "09:00 – 17:00 IST",
+    venue: "Main Auditorium",
+    registrationStatus: "Archived",
+    summary:
+      "Archived program materials and lecture notes from the 2025 Winter School attended by 110 doctoral scholars.",
+    agenda: ["Archived Lecture Series & Lab Manuals"],
+    speakers: ["CBOS Faculty"],
+    image: "/images/science/nanophotonics-waveguide.svg",
+    imageAlt: "Illustrative archived winter school visual",
+  },
+];

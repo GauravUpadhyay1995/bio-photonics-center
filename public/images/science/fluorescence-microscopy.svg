@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#090D16"/>
+  <defs>
+    <radialGradient id="cell1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#0891B2" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cell2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#059669" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="290" cy="230" r="130" fill="url(#cell1)"/>
+  <circle cx="490" cy="270" r="145" fill="url(#cell2)"/>
+  <!-- Organelles / Lifetime Contours -->
+  <ellipse cx="290" cy="230" rx="58" ry="42" stroke="#67E8F9" stroke-width="2" fill="none"/>
+  <circle cx="280" cy="225" r="16" stroke="#A5F3FC" stroke-width="1.5" fill="#22D3EE" fill-opacity="0.25"/>
+  <ellipse cx="490" cy="270" rx="68" ry="48" stroke="#6EE7B7" stroke-width="2" fill="none"/>
+  <circle cx="505" cy="265" r="18" stroke="#A7F3D0" stroke-width="1.5" fill="#10B981" fill-opacity="0.25"/>
+  <!-- Scale Bar -->
+  <line x1="600" y1="430" x2="720" y2="430" stroke="#E2E8F0" stroke-width="3"/>
+  <text x="660" y="452" fill="#E2E8F0" font-family="monospace" font-size="12" text-anchor="middle">5 µm • FLIM</text>
+  <text x="80" y="70" fill="#94A3B8" font-family="monospace" font-size="13">TWO-PHOTON NADH / FAD METABOLIC LIFETIME MAP</text>
+</svg>
